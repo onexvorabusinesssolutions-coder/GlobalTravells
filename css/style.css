@@ -8249,6 +8249,18 @@ textarea.form-control {
     .ftco-footer-social li a:hover {
       color: #fff; }
 
+.ftco-footer-social li a.facebook-icon { background: #1877F2; }
+.ftco-footer-social li a.facebook-icon span { color: #fff; }
+.ftco-footer-social li a.facebook-icon:hover { background: #0d65d9; }
+
+.ftco-footer-social li a.instagram-icon { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+.ftco-footer-social li a.instagram-icon span { color: #fff; }
+.ftco-footer-social li a.instagram-icon:hover { opacity: 0.85; }
+
+.ftco-footer-social li a.youtube-icon { background: #FF0000; }
+.ftco-footer-social li a.youtube-icon span { color: #fff; }
+.ftco-footer-social li a.youtube-icon:hover { background: #cc0000; }
+
 .footer-small-nav > li {
   display: inline-block; }
   .footer-small-nav > li a {
